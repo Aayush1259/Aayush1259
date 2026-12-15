@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 136" width="840" height="136" role="img" aria-labelledby="t d">
+<title id="t">Trust or check? A game in three rounds.</title>
+<desc id="d">Three markers show round 1, round 2 and round 3.</desc>
+<rect x="1" y="1" width="838" height="134" rx="16" fill="#151b23" stroke="#3d444d"/>
+<text x="40" y="62" font-size="28" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">Can you tell when</text>
+<text x="40" y="96" font-size="28" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">an AI is wrong?</text>
+<rect x="430" y="46" width="112" height="44" rx="22" fill="#0d1117" stroke="#338ced" stroke-width="2"/><text x="486" y="74" font-size="17" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600">Round 1</text>
+<rect x="556" y="46" width="112" height="44" rx="22" fill="#0d1117" stroke="#338ced" stroke-width="2"/><text x="612" y="74" font-size="17" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600">Round 2</text>
+<rect x="682" y="46" width="112" height="44" rx="22" fill="#0d1117" stroke="#338ced" stroke-width="2"/><text x="738" y="74" font-size="17" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600">Round 3</text>
+</svg>

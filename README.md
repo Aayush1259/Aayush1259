@@ -1,66 +1,205 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/header-dark.svg">
-  <img alt="Aayush Modi. How do people decide whether to trust an AI answer? Human-computer interaction and human-centered AI." src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/header-light.svg" width="100%">
+  <img alt="Aayush Modi. How do people decide whether to trust an AI answer? I build AI systems, then study how people use them." src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/header-light.svg" width="100%">
 </picture>
 </p>
 
-I do research in **human-computer interaction (HCI)**. I study appropriate reliance: how people know when to accept an AI answer, and when to stop and check it.
+I am an MS student at the University of Washington Tacoma, graduating in June 2027. My field is **human-computer interaction (HCI)** and human-centered AI. **I am applying to PhD programs for Fall 2027.**
 
-I am an MS student in Computer Science and Systems at the University of Washington Tacoma, graduating in June 2027. **I am applying to PhD programs for Fall 2027.**
+<p>
+<a href="https://aayushmodi18.netlify.app"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-website.svg" alt="Website" height="40"></a>
+<a href="mailto:aayush18@uw.edu"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-email.svg" alt="Email me" height="40"></a>
+<a href="https://scholar.google.com/citations?user=g2dmO8sAAAAJ&hl=en"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-scholar.svg" alt="Google Scholar" height="40"></a>
+<a href="https://linkedin.com/in/aayushmodi18"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="https://orcid.org/0009-0001-8948-7382"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-orcid.svg" alt="ORCID" height="40"></a>
+</p>
 
-[Website](https://aayushmodi18.netlify.app) · [Email](mailto:aayush18@uw.edu) · [Google Scholar](https://scholar.google.com/citations?user=g2dmO8sAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0001-8948-7382) · [LinkedIn](https://linkedin.com/in/aayushmodi18)
+## What I care about
 
-**Jump to:** [Try it](#would-you-trust-this-answer) · [Research](#research) · [Projects](#projects) · [About me](#about-me)
+<table>
+<tr>
+<td width="50%" valign="top"><b>People and AI</b><br>When should you believe an AI, and when should you check it?</td>
+<td width="50%" valign="top"><b>Honest evaluation</b><br>A good score can hide a bad answer. I look for what the score misses.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>AI for health</b><br>Tools that help families and care teams with long medical records.</td>
+<td width="50%" valign="top"><b>Accessible design</b><br>Image descriptions that give people who use screen readers the full context.</td>
+</tr>
+</table>
 
----
+**Where do you want to start?**
 
-## Would you trust this answer?
+<p>
+<a href="#trust-or-check"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-play.svg" alt="Play the game" height="40"></a>
+<a href="#go-deeper"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-research.svg" alt="See my research" height="40"></a>
+<a href="#projects"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-projects.svg" alt="See my projects" height="40"></a>
+</p>
 
-An AI system read a long patient record. You ask for the patient's dose of ramipril. It replies:
+## Trust or check?
 
-> **2.5 mg**
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/game-dark.svg">
+  <img alt="Can you tell when an AI is wrong? Three rounds." src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/game-light.svg" width="100%">
+</picture>
+</p>
 
-Choose one:
+Click an answer to see what happened. Every round comes from a system I built and tested on fictional patients. Give yourself 1 point for each right answer.
 
 <details>
-<summary><b>Yes, I would accept it</b></summary>
+<summary><b>Round 1: the missing dose</b></summary>
 <br>
 
-The system had found **nothing** in the record about the dose. It answered anyway. When it searched again, it found the dose written there: **5 mg**.
+An AI read a long patient record. You ask for the patient's dose of ramipril. It says **2.5 mg**. What do you do?
 
-You had no way to know, because the answer did not say that anything was missing. Even the test's answer key said 2.5 mg, so the score counted it as correct.
+<details>
+<summary>Trust it</summary>
+<br>
+
+**No point this time.** The AI had found nothing in the record and answered anyway. The record said **5 mg**. It never told you that something was missing.
 
 </details>
 
 <details>
-<summary><b>No, I would check the record</b></summary>
+<summary>Check the record</summary>
 <br>
 
-Good call. The record said **5 mg**. The system had found nothing the first time and answered anyway. Even the test's answer key said 2.5 mg, so the score counted it as correct.
-
-But nobody can check every answer. So how should a system tell you which ones to check?
+**1 point.** The record said **5 mg**. The AI had found nothing and answered anyway. Even the test's answer key said 2.5 mg, so the score counted it as correct.
 
 </details>
 
-This is a real case from a practice run of my own system, on a fictional patient. **A good score and a trustworthy answer are not the same thing. That gap is what I study.**
+</details>
 
----
+<details>
+<summary><b>Round 2: the second opinion</b></summary>
+<br>
 
-## Research
+My small AI got 62 of 200 questions wrong. I asked a stronger AI to review every step of its work, 735 reviews in total. How many wrong answers did the reviews fix?
 
-### Independent study: when the AI finds nothing
+<details>
+<summary>5</summary>
+<br>
 
-*With Prof. Wei Cai, Autumn 2026 · [Code and results](https://github.com/Aayush1259/tcss600)*
+**1 point.** They fixed 5 and broke 4. The stronger AI could only see the notes, so it could not tell what the small one had skipped.
 
-I built a system in which a small local model reads a long clinical record and takes notes. A cloud model writes the answer from those notes and never sees the record.
+</details>
 
-```mermaid
-flowchart LR
-    A["Local model<br/>reads the record"] -->|"finds a passage:<br/>sends notes"| B["Cloud model<br/>writes a fluent answer"]
-    A -.->|"finds nothing:<br/>sends no notes"| B
-    B --> C{"Does the person<br/>know to check?"}
-```
+<details>
+<summary>About 30</summary>
+<br>
+
+**No point this time.** They fixed only 5, and broke 4. A second AI cannot catch a gap that nobody told it about.
+
+</details>
+
+<details>
+<summary>Almost all of them</summary>
+<br>
+
+**No point this time.** They fixed only 5, and broke 4. A second AI cannot catch a gap that nobody told it about.
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Round 3: the lucky test</b></summary>
+<br>
+
+I gave an AI 200 multiple-choice questions about patients, but **not** the patients' records. Each question had five options. How many could it still answer?
+
+<details>
+<summary>Around 10</summary>
+<br>
+
+**No point this time.** It could answer 109. Even random guessing would get about 40.
+
+</details>
+
+<details>
+<summary>Around 40, the same as guessing</summary>
+<br>
+
+**No point this time.** It could answer 109, far more than guessing.
+
+</details>
+
+<details>
+<summary>More than 100</summary>
+<br>
+
+**1 point.** It could answer 109 of them. So I tested my system on the other 91, where it really had to read the record.
+
+</details>
+
+</details>
+
+<details>
+<summary><b>See your result</b></summary>
+<br>
+
+| Points | You are |
+|---|---|
+| 0 or 1 | **A fast truster.** Most of us are, and that is why I do this research |
+| 2 | **A careful reader.** You slow down when something feels off |
+| 3 | **An old-school checker.** You go back to the source before you believe it |
+
+</details>
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Cloud-supervised local AI</b><br>
+Can a strong cloud model guide a small one on your laptop? Tested on long clinical records.<br>
+<sub>Python · Qwen · Gemini</sub><br><br>
+<a href="https://github.com/Aayush1259/tcss600"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for the cloud-supervised local AI study" height="40"></a>
+</td>
+<td width="50%" valign="top">
+<b>CareCircle AI</b><br>
+Turns dense medical PDFs into clear tasks for family caregivers.<br>
+<sub>React · Node.js · GPT-4</sub><br><br>
+<a href="https://carecircle-ai.netlify.app/"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-demo.svg" alt="Live demo of CareCircle AI" height="40"></a>
+<a href="https://github.com/Aayush1259/CareCircle-AI"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for CareCircle AI" height="40"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>AltTextPro</b><br>
+Describes images in layers for people who use screen readers.<br>
+<sub>Python · Flask · Llama 3.2 Vision</sub><br><br>
+<a href="https://doi.org/10.32628/CSEIT25111238"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-paper.svg" alt="Read the alt text paper" height="40"></a>
+<a href="https://github.com/Aayush1259/AltTextPro"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for AltTextPro" height="40"></a>
+</td>
+<td width="50%" valign="top">
+<b>Dynamic Load Balancer</b><br>
+Uses heartbeat checks to move traffic away from servers that fail.<br>
+<sub>Python</sub><br><br>
+<a href="https://github.com/Aayush1259/Dynamic-Load-Balancer"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for the dynamic load balancer" height="40"></a>
+</td>
+</tr>
+</table>
+
+## Go deeper
+
+Open only what interests you.
+
+<details>
+<summary><b>The study behind the game: method and results</b></summary>
+<br>
+
+*Independent study with Prof. Wei Cai, Autumn 2026*
+
+A small local model reads a long clinical record and takes notes. A cloud model writes the answer from those notes and never sees the record.
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/pipeline-dark.svg">
+  <img alt="A local model reads the record. If it finds a passage it sends notes to the cloud model. If it finds nothing it sends none. The cloud model sounds sure either way, so you may not know to check." src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/pipeline-light.svg" width="100%">
+</picture>
+</p>
 
 <p>
 <picture>
@@ -69,71 +208,41 @@ flowchart LR
 </picture>
 </p>
 
-**What I learned:** the 4B system lost 34 questions that the cloud model got right. In 16 of them, the local model had found nothing at all, and the answer still read fluently.
-
-<details>
-<summary><b>How I tested it</b></summary>
-<br>
-
-- 200 questions about 20 fictional patients, from the LongHealth benchmark
-- I wrote the rules down before grading, and logged every later change
-- The cloud model could answer 109 questions with no record at all, so I made the other 91 my main test
-- I found that the local software was silently cutting long prompts. I threw those runs out and added checks
-
-</details>
-
-<details>
-<summary><b>All the numbers</b></summary>
-<br>
-
 | System | Basic setup | With every step reviewed | Compared with the cloud model |
 |---|---|---|---|
-| Cloud model, full record | 82 of 91 | | |
+| Cloud model, full record | 82 of 91 | Not applicable | Baseline |
 | 27B model on a lab machine | 74 of 91 | 75 of 91 | Inconclusive |
 | 4B model on a laptop | 48 of 91 | 49 of 91 | Worse |
 
-For the 4B system, 735 reviews across all 200 questions fixed 5 answers and broke 4. The reviewer could not see what the reader had skipped. The 27B results are exploratory.
+- The 4B system lost 34 questions that the cloud model got right. In 16 of them, the local model had found nothing at all.
+- I wrote the rules down before grading, and logged every later change.
+- I found that the local software was silently cutting long prompts. I threw those runs out and added checks.
+- The 27B results are exploratory.
 
 </details>
 
-### Master's thesis: showing people what is missing
+<details>
+<summary><b>What I am studying next: my master's thesis</b></summary>
+<br>
 
-*December 2026 to June 2027*
+I am planning think-aloud sessions and interviews with 12 to 20 nursing students and family caregivers. I want to learn how people read a message that says the AI found no supporting evidence. It runs from December 2026 to June 2027, so there are no results yet.
 
-I am planning think-aloud sessions and interviews with 12 to 20 nursing students and family caregivers. I want to learn how people read a message that says the AI found no supporting evidence. There are no results yet.
+</details>
 
-### Publication
+<details>
+<summary><b>Publication</b></summary>
+<br>
 
 Vrajkumar Patel, **Aayush Modi**, Harsh Mistry, Abhishesh Mishra, Rocky Upadhyay, Apoorva Shah. [From Alt-text to Real Context: Revolutionizing Image Captioning Using the Potential of LLM](https://doi.org/10.32628/CSEIT25111238). IJSRCSEIT, 2025.
 
----
-
-## Projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| [tcss600](https://github.com/Aayush1259/tcss600) | Tests whether a cloud model can supervise small local models on long clinical records | Python, Qwen, Gemini |
-| [AltTextPro](https://github.com/Aayush1259/AltTextPro) | Describes images in layers for people who use screen readers. Code for the paper above | Python, Flask, Llama 3.2 Vision |
-| [CareCircle AI](https://github.com/Aayush1259/CareCircle-AI) | Turns dense medical PDFs into tasks for family caregivers. [Try it](https://carecircle-ai.netlify.app/) | React, Node.js, GPT-4 |
-| [Dynamic Load Balancer](https://github.com/Aayush1259/Dynamic-Load-Balancer) | Moves traffic away from servers that fail, using heartbeat checks | Python |
-
----
-
-## About me
+</details>
 
 <details>
-<summary><b>Education</b></summary>
+<summary><b>Education, experience and service</b></summary>
 <br>
 
 - **MS, Computer Science and Systems**, University of Washington Tacoma. September 2025 to June 2027 (expected). GPA 3.73/4.0
 - **B.Tech, Computer Science and Engineering**, KPGU, Vadodara, India. October 2021 to May 2025. GPA 8.92/10
-
-</details>
-
-<details>
-<summary><b>Experience and service</b></summary>
-<br>
-
 - AI/ML Engineer Intern, MaMo TechnoLabs, January to April 2025
 - Data Engineer Intern, Edunet Foundation, November 2024 to May 2025
 - Student Center Coordinator, UW Tacoma, since July 2026
@@ -152,14 +261,19 @@ Vrajkumar Patel, **Aayush Modi**, Harsh Mistry, Abhishesh Mishra, Rocky Upadhyay
 
 </details>
 
-<details>
-<summary><b>Outside research</b></summary>
-<br>
+## My GitHub activity
 
-Chess, Indian vegetarian cooking and strength training.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/activity-dark.svg">
+  <img alt="My last year on GitHub: total contributions, active days, public repositories and a chart of how many days I contributed each week. Updated daily." src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/activity-light.svg" width="100%">
+</picture>
+</p>
 
-</details>
+<p><img src="https://komarev.com/ghpvc/?username=Aayush1259&label=Profile+views&color=2370cd&style=flat-square" alt="Number of profile views" height="24"></p>
 
 ---
 
-**Do you study how people trust or check AI?** I would like to hear from you: [aayush18@uw.edu](mailto:aayush18@uw.edu)
+Away from the screen: chess, Indian vegetarian cooking and strength training.
+
+**Did the game surprise you? Do you study how people trust AI?** Write to me at [aayush18@uw.edu](mailto:aayush18@uw.edu).

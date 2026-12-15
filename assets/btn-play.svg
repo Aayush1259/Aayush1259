@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 40" width="164" height="40" role="img" aria-labelledby="t d">
+<title id="t">Play the game</title>
+<desc id="d">Button</desc>
+<rect x="1" y="1" width="162" height="38" rx="10" fill="#2370cd" stroke="#2370cd" stroke-width="1.5"/>
+<g transform="translate(15 11)" fill="none" stroke="#ffffff" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2l11 7-11 7z"/></g>
+<text x="43" y="26" font-size="16" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Play the game</text>
+</svg>
