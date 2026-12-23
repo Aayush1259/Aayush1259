@@ -5,7 +5,9 @@
 </picture>
 </p>
 
-I am an MS student at the University of Washington Tacoma, graduating in June 2027. My field is **human-computer interaction (HCI)** and human-centered AI. **I am applying to PhD programs for Fall 2027.**
+I am an MS student at the University of Washington Tacoma, graduating in June 2027. My field is **human-computer interaction (HCI)** and human-centered AI. I study when people should trust an AI answer, and I build and test AI software.
+
+**I am applying to PhD programs for Fall 2027. I am also looking for AI/ML and software internships and new-grad roles.**
 
 <p>
 <a href="https://aayushmodi18.netlify.app"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-website.svg" alt="Website" height="40"></a>
@@ -14,6 +16,17 @@ I am an MS student at the University of Washington Tacoma, graduating in June 20
 <a href="https://linkedin.com/in/aayushmodi18"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
 <a href="https://orcid.org/0009-0001-8948-7382"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-orcid.svg" alt="ORCID" height="40"></a>
 </p>
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>For professors and PhD programs</b><br>
+I want to study how people decide whether to rely on an AI, and what helps them notice when it is wrong.<br><br>
+<a href="#go-deeper">My research</a> · <a href="https://doi.org/10.32628/CSEIT25111238">Published paper</a> · <a href="https://aayushmodi18.netlify.app/research/">Research page</a></td>
+<td width="50%" valign="top"><b>For recruiters and hiring teams</b><br>
+I build AI apps and backend systems, and I measure whether they work. I can start an internship now on CPT, or full time after June 2027 on OPT.<br><br>
+<a href="https://aayushmodi18.netlify.app/resume.pdf">Resume</a> · <a href="#projects">Projects</a> · <a href="https://aayushmodi18.netlify.app/demos/">Try my demos</a></td>
+</tr>
+</table>
 
 ## What I care about
 
@@ -153,14 +166,14 @@ I gave an AI 200 multiple-choice questions about patients, but **not** the patie
 <tr>
 <td width="50%" valign="top">
 <b>Cloud-supervised local AI</b><br>
-Can a strong cloud model guide a small one on your laptop? Tested on long clinical records.<br>
+Can a strong cloud model guide a small one on your laptop? It cut cloud cost by 76% to 91%, but the laptop setup got far fewer answers right.<br>
 <sub>Python · Qwen · Gemini</sub><br><br>
 <a href="https://github.com/Aayush1259/tcss600"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for the cloud-supervised local AI study" height="40"></a>
 </td>
 <td width="50%" valign="top">
 <b>CareCircle AI</b><br>
-Turns dense medical PDFs into clear tasks for family caregivers.<br>
-<sub>React · Node.js · GPT-4</sub><br><br>
+Turns medical PDFs into a summary and tasks for family caregivers. In a test of 5 user roles, it blocked all 133 forbidden requests.<br>
+<sub>TypeScript · React · Node.js · OpenAI API</sub><br><br>
 <a href="https://carecircle-ai.netlify.app/"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-demo.svg" alt="Live demo of CareCircle AI" height="40"></a>
 <a href="https://github.com/Aayush1259/CareCircle-AI"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for CareCircle AI" height="40"></a>
 </td>
@@ -175,9 +188,23 @@ Describes images in layers for people who use screen readers.<br>
 </td>
 <td width="50%" valign="top">
 <b>Dynamic Load Balancer</b><br>
-Uses heartbeat checks to move traffic away from servers that fail.<br>
-<sub>Python</sub><br><br>
+Keeps working when a server crashes. Lost requests fell from 8 to 0 out of 4,500.<br>
+<sub>Python · Flask</sub><br><br>
 <a href="https://github.com/Aayush1259/Dynamic-Load-Balancer"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for the dynamic load balancer" height="40"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Leakage Lab</b><br>
+Why my stock predictor scored almost perfectly and still had no skill. I traced it to 2 inputs it should not have had.<br>
+<sub>Python · scikit-learn · Streamlit</sub><br><br>
+<a href="https://finflexx-aayush1259.netlify.app/"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-demo.svg" alt="Live site of Leakage Lab" height="40"></a>
+<a href="https://github.com/Aayush1259/ML_Based_Stock_Market_Analysis_and_Prediction_Model"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for Leakage Lab" height="40"></a>
+</td>
+<td width="50%" valign="top">
+<b>Aethos AI</b> (in progress, private code)<br>
+An options-trading assistant that suggests a trade, asks a person before it orders by default, and grades its own forecasts. So far they are no better than a simple guess.<br>
+<sub>Python · LangGraph · PostgreSQL</sub>
 </td>
 </tr>
 </table>
@@ -243,8 +270,8 @@ Vrajkumar Patel, **Aayush Modi**, Harsh Mistry, Abhishesh Mishra, Rocky Upadhyay
 
 - **MS, Computer Science and Systems**, University of Washington Tacoma. September 2025 to June 2027 (expected). GPA 3.73/4.0
 - **B.Tech, Computer Science and Engineering**, KPGU, Vadodara, India. October 2021 to May 2025. GPA 8.92/10
-- AI/ML Engineer Intern, MaMo TechnoLabs, January to April 2025
-- Data Engineer Intern, Edunet Foundation, November 2024 to May 2025
+- AI/ML Engineer Intern, MaMo TechnoLabs, January to March 2025
+- Intern, Educate to Employ Program, Edunet Foundation, November 2024 to April 2025
 - Student Center Coordinator, UW Tacoma, since July 2026
 - Vice President, Indian Students Association, UW Tacoma, since June 2026
 - Student Specialist, Library Makerspace, UW Tacoma, since May 2026
@@ -255,9 +282,9 @@ Vrajkumar Patel, **Aayush Modi**, Harsh Mistry, Abhishesh Mishra, Rocky Upadhyay
 <summary><b>Tools I use</b></summary>
 <br>
 
-- **Languages:** Python, C, C++, JavaScript, SQL
+- **Languages:** Python, SQL, JavaScript, TypeScript, C, C++
 - **AI and evaluation:** PyTorch, Hugging Face, Ollama, LangGraph, pre-registered tests, bootstrap confidence intervals
-- **Systems:** FastAPI, Node.js, React, PostgreSQL, Docker, Google Cloud
+- **Systems:** Flask, Node.js, React, PostgreSQL, Docker, Google Cloud
 
 </details>
 
@@ -276,4 +303,4 @@ Vrajkumar Patel, **Aayush Modi**, Harsh Mistry, Abhishesh Mishra, Rocky Upadhyay
 
 Away from the screen: chess, Indian vegetarian cooking and strength training.
 
-**Did the game surprise you? Do you study how people trust AI?** Write to me at [aayush18@uw.edu](mailto:aayush18@uw.edu).
+**Do you study how people trust AI, or are you hiring someone who tests it?** Write to me at [aayush18@uw.edu](mailto:aayush18@uw.edu).
