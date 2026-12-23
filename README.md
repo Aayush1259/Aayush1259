@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/header-dark.svg">
-  <img alt="Aayush Modi. How do people decide whether to trust an AI answer? I build AI systems, then study how people use them." src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/header-light.svg" width="100%">
+  <img alt="Aayush Modi. How do people decide whether to trust an AI answer? I build and test AI systems. Next, I will study how people decide when to trust them." src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/header-light.svg" width="100%">
 </picture>
 </p>
 
@@ -33,7 +33,7 @@ I build AI apps and backend systems, and I measure whether they work. I can star
 <table>
 <tr>
 <td width="50%" valign="top"><b>People and AI</b><br>When should you believe an AI, and when should you check it?</td>
-<td width="50%" valign="top"><b>Honest evaluation</b><br>A good score can hide a bad answer. I look for what the score misses.</td>
+<td width="50%" valign="top"><b>Honest evaluation</b><br>A good score can hide a bad answer. In 16 of the 34 questions my laptop system lost, the local model had found nothing, and the answer did not say so.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><b>AI for health</b><br>Tools that help families and care teams with long medical records.</td>
@@ -154,7 +154,7 @@ I gave an AI 200 multiple-choice questions about patients, but **not** the patie
 
 | Points | You are |
 |---|---|
-| 0 or 1 | **A fast truster.** Most of us are, and that is why I do this research |
+| 0 or 1 | **A fast truster.** This is only a game, not a test of how you trust AI |
 | 2 | **A careful reader.** You slow down when something feels off |
 | 3 | **An old-school checker.** You go back to the source before you believe it |
 
@@ -166,7 +166,7 @@ I gave an AI 200 multiple-choice questions about patients, but **not** the patie
 <tr>
 <td width="50%" valign="top">
 <b>Cloud-supervised local AI</b><br>
-Can a strong cloud model guide a small one on your laptop? It cut cloud cost by 76% to 91%, but the laptop setup got far fewer answers right.<br>
+Can a strong cloud model guide a small one on your laptop? My laptop setup cut cloud cost by 76% to 91%, but got only 48 or 49 of the 91 hardest questions right. The cloud model alone got 82.<br>
 <sub>Python · Qwen · Gemini</sub><br><br>
 <a href="https://github.com/Aayush1259/tcss600"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-code.svg" alt="Code for the cloud-supervised local AI study" height="40"></a>
 </td>
@@ -252,7 +252,7 @@ A small local model reads a long clinical record and takes notes. A cloud model 
 <summary><b>What I am studying next: my master's thesis</b></summary>
 <br>
 
-I am planning think-aloud sessions and interviews with 12 to 20 nursing students and family caregivers. I want to learn how people read a message that says the AI found no supporting evidence. It runs from December 2026 to June 2027, so there are no results yet.
+I am planning think-aloud sessions and interviews with 12 to 20 nursing students and family caregivers. I want to learn how people read a message that says the AI found no supporting evidence. It runs from January to June 2027, so there are no results yet.
 
 </details>
 
@@ -283,7 +283,7 @@ Vrajkumar Patel, **Aayush Modi**, Harsh Mistry, Abhishesh Mishra, Rocky Upadhyay
 <br>
 
 - **Languages:** Python, SQL, JavaScript, TypeScript, C, C++
-- **AI and evaluation:** PyTorch, Hugging Face, Ollama, LangGraph, pre-registered tests, bootstrap confidence intervals
+- **AI and evaluation:** PyTorch, Hugging Face, Ollama, LangGraph, analysis plans written before grading, bootstrap confidence intervals
 - **Systems:** Flask, Node.js, React, PostgreSQL, Docker, Google Cloud
 
 </details>
