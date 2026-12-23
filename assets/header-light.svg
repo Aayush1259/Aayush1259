@@ -11,7 +11,8 @@
 <text x="40" y="104" font-size="46" fill="#191919" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">Aayush Modi</text>
 <text x="40" y="152" font-size="25" fill="#191919" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">How do people decide whether</text>
 <text x="40" y="184" font-size="25" fill="#191919" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">to trust an AI answer?</text>
-<text x="40" y="228" font-size="18" fill="#57606a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" >I build AI systems, then study how people use them.</text>
+<text x="40" y="222" font-size="18" fill="#57606a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" >I build and test AI systems. Next, I will study</text>
+<text x="40" y="247" font-size="18" fill="#57606a" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" >how people decide when to trust them.</text>
 <rect x="590" y="34" width="206" height="212" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
 <rect x="610" y="66" width="150" height="8" rx="4" fill="#c2c9d1"/>
 <rect x="610" y="90" width="166" height="8" rx="4" fill="#c2c9d1"/>

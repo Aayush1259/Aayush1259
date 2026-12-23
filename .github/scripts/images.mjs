@@ -30,7 +30,8 @@ function header(t) {
 ${text(40, 104, 46, t.ink, 'Aayush Modi', 'font-weight="700"')}
 ${text(40, 152, 25, t.ink, 'How do people decide whether', 'font-weight="600"')}
 ${text(40, 184, 25, t.ink, 'to trust an AI answer?', 'font-weight="600"')}
-${text(40, 228, 18, t.ink2, 'I build AI systems, then study how people use them.')}
+${text(40, 222, 18, t.ink2, 'I build and test AI systems. Next, I will study')}
+${text(40, 247, 18, t.ink2, 'how people decide when to trust them.')}
 <rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="10" fill="${t.surface}" stroke="${t.border}"/>
 ${lines}
 <rect class="scan" x="${px + 8}" y="${py + 8}" width="${pw - 16}" height="24" rx="6" fill="${t.wash}"/>`);
