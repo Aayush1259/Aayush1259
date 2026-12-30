@@ -1,25 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" width="840" height="280" role="img" aria-labelledby="t d">
-<title id="t">Aayush Modi. How do people decide whether to trust an AI answer?</title>
-<desc id="d">Beside the text is a drawing of a document with one missing line, marked: nothing found here.</desc>
-<style>
-.scan { opacity: 0; }
-@media (prefers-reduced-motion: no-preference) { .scan { animation: scan 2.4s ease-in-out 2; } }
-@keyframes scan { 0% { transform: translateY(0); opacity: 0; } 12% { opacity: .22; } 88% { opacity: .22; } 100% { transform: translateY(172px); opacity: 0; } }
-</style>
-<rect x="1" y="1" width="838" height="278" rx="16" fill="#151b23" stroke="#3d444d"/>
-<rect x="40" y="46" width="44" height="5" rx="2.5" fill="#338ced"/>
-<text x="40" y="104" font-size="46" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">Aayush Modi</text>
-<text x="40" y="152" font-size="25" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">How do people decide whether</text>
-<text x="40" y="184" font-size="25" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">to trust an AI answer?</text>
-<text x="40" y="222" font-size="18" fill="#9ea7b1" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" >I build and test AI systems. Next, I will study</text>
-<text x="40" y="247" font-size="18" fill="#9ea7b1" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" >how people decide when to trust them.</text>
-<rect x="590" y="34" width="206" height="212" rx="10" fill="#0d1117" stroke="#3d444d"/>
-<rect x="610" y="66" width="150" height="8" rx="4" fill="#4a525c"/>
-<rect x="610" y="90" width="166" height="8" rx="4" fill="#4a525c"/>
-<rect x="610" y="114" width="132" height="8" rx="4" fill="#4a525c"/>
-<rect x="604" y="130" width="178" height="24" rx="6" fill="#0d1117" stroke="#e76624" stroke-width="2" stroke-dasharray="6 4"/><text x="693" y="147" font-size="14" fill="#efefef" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600">nothing found here</text>
-<rect x="610" y="162" width="158" height="8" rx="4" fill="#4a525c"/>
-<rect x="610" y="186" width="120" height="8" rx="4" fill="#4a525c"/>
-<rect x="610" y="210" width="162" height="8" rx="4" fill="#4a525c"/>
-<rect class="scan" x="598" y="42" width="190" height="24" rx="6" fill="#338ced"/>
+<title id="t">Aayush Modi. I build AI apps and backend systems. Software, AI/ML and data, with research in human-computer interaction (HCI).</title>
+<desc id="d">Beside the text is a drawing of three servers. One has crashed, and 0 of 4,500 requests were lost in the test.</desc>
+<rect x="1" y="1" width="838" height="278" rx="16" fill="#161616" stroke="#3a3a37"/>
+<rect x="40" y="46" width="44" height="5" rx="2.5" fill="#d4ff3d"/>
+<text x="40" y="104" font-size="46" fill="#f2f1ec" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">Aayush Modi</text>
+<text x="40" y="150" font-size="25" fill="#f2f1ec" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">I build AI apps and backend systems</text>
+<text x="40" y="188" font-size="19" fill="#d4ff3d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">Software  ·  AI/ML  ·  Data</text>
+<text x="40" y="224" font-size="18" fill="#a3a39d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" >Research interest: human-computer interaction (HCI)</text>
+<text x="40" y="248" font-size="18" fill="#a3a39d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" >and when people should trust AI</text>
+<circle cx="596" cy="140" r="16" fill="#d4ff3d" stroke="#d4ff3d" stroke-width="1.5"/><path d="M590 140h11M597 135l5 5-5 5" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612 140C646 140 640 80 676 80" fill="none" stroke="#d4ff3d" stroke-width="2.5"/><rect x="676" y="62" width="124" height="36" rx="8" fill="#0a0a0a" stroke="#3a3a37" stroke-width="1"/><circle cx="694" cy="80" r="5" fill="#d4ff3d"/><text x="708" y="85" font-size="14" fill="#f2f1ec" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">server up</text>
+<path d="M612 140C646 140 640 140 676 140" fill="none" stroke="#ff8a4c" stroke-width="2.5" stroke-dasharray="6 5"/><rect x="676" y="122" width="124" height="36" rx="8" fill="#0a0a0a" stroke="#ff8a4c" stroke-width="2" stroke-dasharray="6 4"/><circle cx="694" cy="140" r="5" fill="#ff8a4c"/><text x="708" y="145" font-size="14" fill="#f2f1ec" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">crashed</text>
+<path d="M612 140C646 140 640 200 676 200" fill="none" stroke="#d4ff3d" stroke-width="2.5"/><rect x="676" y="182" width="124" height="36" rx="8" fill="#0a0a0a" stroke="#3a3a37" stroke-width="1"/><circle cx="694" cy="200" r="5" fill="#d4ff3d"/><text x="708" y="205" font-size="14" fill="#f2f1ec" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">server up</text>
+<text x="800" y="248" font-size="14" fill="#a3a39d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="end">0 of 4,500 requests lost</text>
 </svg>

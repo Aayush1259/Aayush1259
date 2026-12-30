@@ -1,4 +1,4 @@
-// Builds the fixed images: header, game banner, pipeline, results chart and buttons.
+// Builds the fixed images: header, game banner, pipeline and buttons.
 // Run by hand after changing text: node .github/scripts/images.mjs
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { themes, text, svg } from './theme.mjs';
@@ -8,33 +8,24 @@ mkdirSync(OUT, { recursive: true });
 const save = (name, body) => writeFileSync(new URL(`${name}.svg`, OUT), body);
 
 function header(t) {
-  const px = 590, py = 34, pw = 206, ph = 212;
-  const widths = [150, 166, 132, null, 158, 120, 162];
-  const lines = widths.map((w, i) => {
-    const y = py + 32 + i * 24;
-    if (w !== null) return `<rect x="${px + 20}" y="${y}" width="${w}" height="8" rx="4" fill="${t.line}"/>`;
-    return `<rect x="${px + 14}" y="${y - 8}" width="178" height="24" rx="6" fill="${t.surface}" stroke="${t.gap}" stroke-width="2" stroke-dasharray="6 4"/>`
-      + text(px + 103, y + 9, 14, t.ink, 'nothing found here', 'text-anchor="middle" font-weight="600"');
-  }).join('\n');
-  // The scan runs twice and stops within 5 seconds. It does not run when motion is reduced.
-  const style = `<style>
-.scan { opacity: 0; }
-@media (prefers-reduced-motion: no-preference) { .scan { animation: scan 2.4s ease-in-out 2; } }
-@keyframes scan { 0% { transform: translateY(0); opacity: 0; } 12% { opacity: .22; } 88% { opacity: .22; } 100% { transform: translateY(172px); opacity: 0; } }
-</style>`;
-  return svg(840, 280, 'Aayush Modi. How do people decide whether to trust an AI answer?',
-    'Beside the text is a drawing of a document with one missing line, marked: nothing found here.',
-    `${style}
-<rect x="1" y="1" width="838" height="278" rx="16" fill="${t.card}" stroke="${t.border}"/>
+  // The drawing is the load balancer project: one server crashes and the others take its requests.
+  const servers = [[62, true], [122, false], [182, true]].map(([y, up]) =>
+    `<path d="M612 140C646 140 640 ${y + 18} 676 ${y + 18}" fill="none" stroke="${up ? t.accent : t.gap}" stroke-width="2.5"${up ? '' : ' stroke-dasharray="6 5"'}/>`
+    + `<rect x="676" y="${y}" width="124" height="36" rx="8" fill="${t.surface}" stroke="${up ? t.border : t.gap}" stroke-width="${up ? 1 : 2}"${up ? '' : ' stroke-dasharray="6 4"'}/>`
+    + `<circle cx="694" cy="${y + 18}" r="5" fill="${up ? t.accent : t.gap}"/>`
+    + text(708, y + 23, 14, t.ink, up ? 'server up' : 'crashed', 'font-weight="600"')).join('\n');
+  return svg(840, 280, 'Aayush Modi. I build AI apps and backend systems. Software, AI/ML and data, with research in human-computer interaction (HCI).',
+    'Beside the text is a drawing of three servers. One has crashed, and 0 of 4,500 requests were lost in the test.',
+    `<rect x="1" y="1" width="838" height="278" rx="16" fill="${t.card}" stroke="${t.border}"/>
 <rect x="40" y="46" width="44" height="5" rx="2.5" fill="${t.accent}"/>
 ${text(40, 104, 46, t.ink, 'Aayush Modi', 'font-weight="700"')}
-${text(40, 152, 25, t.ink, 'How do people decide whether', 'font-weight="600"')}
-${text(40, 184, 25, t.ink, 'to trust an AI answer?', 'font-weight="600"')}
-${text(40, 222, 18, t.ink2, 'I build and test AI systems. Next, I will study')}
-${text(40, 247, 18, t.ink2, 'how people decide when to trust them.')}
-<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="10" fill="${t.surface}" stroke="${t.border}"/>
-${lines}
-<rect class="scan" x="${px + 8}" y="${py + 8}" width="${pw - 16}" height="24" rx="6" fill="${t.wash}"/>`);
+${text(40, 150, 25, t.ink, 'I build AI apps and backend systems', 'font-weight="600"')}
+${text(40, 188, 19, t.accent, 'Software  \u00b7  AI/ML  \u00b7  Data', 'font-weight="600"')}
+${text(40, 224, 18, t.ink2, 'Research interest: human-computer interaction (HCI)')}
+${text(40, 248, 18, t.ink2, 'and when people should trust AI')}
+<circle cx="596" cy="140" r="16" fill="#d4ff3d" stroke="${t.accent}" stroke-width="1.5"/><path d="M590 140h11M597 135l5 5-5 5" fill="none" stroke="#0a0a0a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+${servers}
+${text(800, 248, 14, t.ink2, '0 of 4,500 requests lost', 'text-anchor="end"')}`);
 }
 
 function game(t) {
@@ -70,29 +61,8 @@ ${text(292, 158, 16, t.ink, 'found nothing:', 'text-anchor="middle"')}${text(292
 ${text(470, 190, 16, t.ink2, 'sounds sure either way', 'text-anchor="middle"')}`);
 }
 
-function results(t) {
-  const rows = [['Cloud model, reads the full record', 82], ['My system, 27B model on a lab machine', 74], ['My system, 4B model on a laptop', 48]];
-  const x0 = 40, w = 690, max = 91, top = 108, step = 66, h = 22, r = 4;
-  const X = (v) => x0 + (v / max) * w;
-  const body = rows.map(([label, v], i) => {
-    const y = top + i * step, x1 = X(v);
-    return text(x0, y, 18, t.ink, label)
-      + `<path d="M${x0} ${y + 10}H${x1 - r}a${r} ${r} 0 0 1 ${r} ${r}V${y + 10 + h - r}a${r} ${r} 0 0 1 -${r} ${r}H${x0}Z" fill="${t.accent}"/>`
-      + text(x1 + 10, y + 28, 20, t.ink, v, 'font-weight="700"');
-  }).join('\n');
-  const yb = top + rows.length * step - 22;
-  return svg(840, 320, 'Right answers on the 91 questions that need the patient record',
-    'Cloud model reading the full record: 82 of 91. My system with a 27B model on a lab machine: 74 of 91. My system with a 4B model on a laptop: 48 of 91. Basic setup, before any review step.',
-    `<rect x="1" y="1" width="838" height="318" rx="16" fill="${t.surface}" stroke="${t.border}"/>
-${text(x0, 42, 22, t.ink, 'Right answers, out of 91 questions that need the record', 'font-weight="700"')}
-${text(x0, 68, 16, t.ink2, 'Basic setup, before any review step. One run each.')}
-<line x1="${X(91)}" y1="${top + 4}" x2="${X(91)}" y2="${yb}" stroke="${t.ink2}" stroke-width="1.5" stroke-dasharray="6 4"/>
-${text(X(91), yb + 22, 15, t.ink2, 'All 91', 'text-anchor="middle"')}
-${text(x0, yb + 22, 15, t.ink2, '0')}
-${body}`);
-}
-
 const icons = {
+  page: '<path d="M4 1h7l4 4v12H4z"/><path d="M7 9h5M7 13h5"/>',
   globe: '<circle cx="9" cy="9" r="8"/><ellipse cx="9" cy="9" rx="3.6" ry="8"/><path d="M1 9h16"/>',
   mail: '<rect x="1" y="3" width="16" height="12" rx="2"/><path d="M1.5 4.5L9 10l7.500-5.500"/>',
   cap: '<path d="M9 3L1 7l8 4 8-4z"/><path d="M4 9v4c2.500 2 7.500 2 10 0V9"/>',
@@ -104,23 +74,23 @@ const icons = {
 };
 // One button design that reads well on light and dark pages.
 function button(name, label, icon, kind) {
-  const w = Math.round(label.length * 7.7 + 64);
-  const [fill, stroke] = kind === 'main' ? ['#2370cd', '#2370cd'] : ['#3d4650', '#6b7682'];
+  const w = Math.round(label.length * 7.7 + (label.length < 7 ? 70 : 64));
+  const [fill, stroke, ink] = kind === 'main' ? ['#d4ff3d', '#3f6212', '#0a0a0a'] : ['#161616', '#6b6b66', '#f2f1ec'];
   save(`btn-${name}`, svg(w, 40, label, 'Button', `<rect x="1" y="1" width="${w - 2}" height="38" rx="10" fill="${fill}" stroke="${stroke}" stroke-width="1.5"/>
-<g transform="translate(15 11)" fill="none" stroke="#ffffff" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">${icons[icon]}</g>
-${text(43, 26, 16, '#ffffff', label, 'font-weight="600"')}`));
+<g transform="translate(15 11)" fill="none" stroke="${ink}" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">${icons[icon]}</g>
+${text(43, 26, 16, ink, label, 'font-weight="600"')}`));
 }
 
 for (const [name, t] of Object.entries(themes)) {
   save(`header-${name}`, header(t));
   save(`game-${name}`, game(t));
   save(`pipeline-${name}`, pipeline(t));
-  save(`results-${name}`, results(t));
 }
 button('play', 'Play the game', 'play', 'main');
 button('research', 'See my research', 'search', 'main');
 button('projects', 'See my projects', 'code', 'main');
-button('website', 'Website', 'globe');
+button('website', 'My website', 'globe', 'main');
+button('resume', 'Resume', 'page');
 button('email', 'Email me', 'mail');
 button('scholar', 'Google Scholar', 'cap');
 button('linkedin', 'LinkedIn', 'people');

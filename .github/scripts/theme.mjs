@@ -2,8 +2,8 @@
 export const FONT = `font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"`;
 
 export const themes = {
-  light: { card: '#f6f8fa', border: '#d1d9e0', surface: '#ffffff', ink: '#191919', ink2: '#57606a', line: '#c2c9d1', accent: '#257de0', wash: '#257de0', base: '#c2c2c2', gap: '#f47230' },
-  dark: { card: '#151b23', border: '#3d444d', surface: '#0d1117', ink: '#efefef', ink2: '#9ea7b1', line: '#4a525c', accent: '#338ced', wash: '#338ced', base: '#474f58', gap: '#e76624' },
+  light: { card: '#f2f1ec', border: '#d6d5cc', surface: '#ffffff', ink: '#0a0a0a', ink2: '#5c5c58', line: '#cfcec6', accent: '#3f6212', wash: '#d4ff3d', base: '#b8b7ae', gap: '#c2410c' },
+  dark: { card: '#161616', border: '#3a3a37', surface: '#0a0a0a', ink: '#f2f1ec', ink2: '#a3a39d', line: '#4a4a47', accent: '#d4ff3d', wash: '#d4ff3d', base: '#4a4a47', gap: '#ff8a4c' },
 };
 
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
