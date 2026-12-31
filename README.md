@@ -7,7 +7,7 @@
 
 **I am looking for software, AI/ML and data roles: an internship in 2027, or full time from summer 2027.** I can start an internship now on CPT, or full time after June 2027 on OPT.
 
-I am an MS Computer Science student at the University of Washington Tacoma, graduating in June 2027. I build AI apps and backend systems, and I measure whether they work.
+I am an MS Computer Science student at the University of Washington, graduating in June 2027. I build AI apps and backend systems, and I measure whether they work.
 
 <p>
 <a href="https://aayushmodi18.netlify.app"><img src="https://raw.githubusercontent.com/Aayush1259/Aayush1259/main/assets/btn-website.svg" alt="Website" height="40"></a>
@@ -81,8 +81,8 @@ An options-trading assistant that suggests a trade, asks a person before it orde
 
 - **AI/ML Engineer Intern**, MaMo TechnoLabs, January to March 2025. Built GreenHealth, a plant-care app that identifies a plant from a photo. About 50 people tried it.
 - **Intern, Educate to Employ Program**, Edunet Foundation, November 2024 to April 2025. Built the first version of Smart Expense Tracker in Python.
-- **On campus at UW Tacoma, 2026 to now:** Student Center Coordinator, Library Makerspace Student Specialist, and Vice President of the Indian Students Association.
-- **MS, Computer Science and Systems**, University of Washington Tacoma, June 2027 (expected). GPA 3.76/4.0
+- **On campus, 2026 to now:** Student Center Coordinator and Library Makerspace Student Specialist at the University of Washington, and Vice President of the Indian Students Association at UW Tacoma.
+- **MS, Computer Science and Systems**, University of Washington, June 2027 (expected). GPA 3.76/4.0
 - **B.Tech, Computer Science and Engineering**, KPGU, Vadodara, India, May 2025. GPA 8.92/10
 
 ## Research
